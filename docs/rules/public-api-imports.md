@@ -1,4 +1,4 @@
-# import-checker/public-api-imports
+# fsd-imports-guard/public-api-imports
 
 📝 Проверка импортов из Public API.
 

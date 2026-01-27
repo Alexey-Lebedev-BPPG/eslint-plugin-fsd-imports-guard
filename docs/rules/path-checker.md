@@ -1,4 +1,4 @@
-# import-checker/path-checker
+# fsd-imports-guard/path-checker
 
 📝 Feature sliced relative path checker.
 

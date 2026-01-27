@@ -1,4 +1,4 @@
-# eslint-plugin-import-checker
+# eslint-plugin-fsd-imports-guard
 
 plugin for production project
 
@@ -10,19 +10,19 @@ You'll first need to install [ESLint](https://eslint.org/):
 npm i eslint --save-dev
 ```
 
-Next, install `eslint-plugin-import-checker`:
+Next, install `eslint-plugin-fsd-imports-guard`:
 
 ```sh
-npm install eslint-plugin-import-checker --save-dev
+npm install eslint-plugin-fsd-imports-guard --save-dev
 ```
 
 ## Usage
 
-Add `import-checker` to the plugins section of your `.eslintrc` configuration file. You can omit the `eslint-plugin-` prefix:
+Add `fsd-imports-guard` to the plugins section of your `.eslintrc` configuration file. You can omit the `eslint-plugin-` prefix:
 
 ```json
 {
-  "plugins": ["import-checker"]
+  "plugins": ["fsd-imports-guard"]
 }
 ```
 
@@ -31,7 +31,7 @@ Then configure the rules you want to use under the rules section.
 ```json
 {
   "rules": {
-    "import-checker/rule-name": 2
+    "fsd-imports-guard/rule-name": 2
   }
 }
 ```

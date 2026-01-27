@@ -1,4 +1,4 @@
-# import-checker/layer-imports
+# fsd-imports-guard/layer-imports
 
 📝 Проверка импортов между слоями FSD архитектуры.
 

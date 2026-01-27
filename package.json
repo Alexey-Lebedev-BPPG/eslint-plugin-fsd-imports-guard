@@ -1,13 +1,13 @@
 {
-  "name": "eslint-plugin-import-checker",
+  "name": "eslint-plugin-fsd-imports-guard",
   "version": "0.0.1",
   "description": "plugin for production project",
   "author": "a.lebedev.bppg@gmail.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Alexey-Lebedev-BPPG/eslint-plugin-import-checker"
+    "url": "https://github.com/Alexey-Lebedev-BPPG/eslint-plugin-fsd-imports-guard"
   },
-  "homepage": "https://github.com/Alexey-Lebedev-BPPG/eslint-plugin-import-checker/blob/master/README.md",
+  "homepage": "https://github.com/Alexey-Lebedev-BPPG/eslint-plugin-fsd-imports-guard/blob/master/README.md",
   "license": "ISC",
   "keywords": [
     "eslint",
